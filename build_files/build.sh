@@ -57,6 +57,12 @@ dnf5 install -y \
     pkcs11-provider \
     sssd
 
+# PhoneBox optional helpers (Now Playing, volume, SVG app icons)
+dnf5 install -y \
+    playerctl \
+    pulseaudio-utils \
+    librsvg2-tools
+
 dnf5 group install -y development-tools
     
 dnf5 install -y polkit-qt6-1
