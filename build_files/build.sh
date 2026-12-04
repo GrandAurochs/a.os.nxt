@@ -110,9 +110,9 @@ rm -rf /opt
 ln -s "$ORIGINAL_OPT_TARGET" /opt
 
 # Waterfox Browser
-dnf5 -y copr enable deltacopy/waterfox
+curl -fsSL https://grandaurochs.github.io/a.fox/waterfox.repo -o /etc/yum.repos.d/waterfox.repo
 dnf5 install -y waterfox
-dnf5 -y copr disable deltacopy/waterfox
+rm -f /etc/yum.repos.d/waterfox.repo
 
 # RPM Fusion & Steam
 dnf5 install -y \
