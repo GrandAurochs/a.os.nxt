@@ -1,0 +1,18 @@
+version: 26.0.0
+name: a-os-main
+displayName: a.OS (AMD/Intel)
+createdAt: 2026-12-08T22:40:00Z
+description: a.OS for AMD and Intel graphics: a Fedora bootc desktop with KDE Plasma, built on Universal Blue.
+license: Apache-2.0
+homeURL: https://github.com/GrandAurochs/a.os.nxt
+keywords:
+  - bootc
+  - fedora
+  - kde
+  - desktop
+  - ublue
+containersImages:
+  - name: bootc
+    image: ghcr.io/grandaurochs/a.os.nxt-main:latest
+    platforms:
+      - linux/amd64
