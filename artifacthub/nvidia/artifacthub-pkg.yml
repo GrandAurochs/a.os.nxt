@@ -2,7 +2,7 @@ version: 26.0.0
 name: a-os-nvidia
 displayName: a.OS (NVIDIA)
 createdAt: 2026-12-08T22:40:00Z
-description: a.OS for NVIDIA graphics: a Fedora bootc desktop with KDE Plasma, built on Universal Blue.
+description: "a.OS for NVIDIA graphics: a Fedora bootc desktop with KDE Plasma, built on Universal Blue."
 license: Apache-2.0
 homeURL: https://github.com/GrandAurochs/a.os.nxt
 keywords:
